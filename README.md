@@ -4,6 +4,8 @@ If you have an HT-S60 Home Theatre system and you can't be bothered to use the '
 
 This proved to be more annoying than I initially thought. The HT system doesn't use simple hex commands, it wraps Google Protobuf data inside a custom frame with a calculated checksum. Then it silently drops all commands if the app doesn't acknowledge its events by toggling a sequence bit. It also requires all data to be chunked into exactly 20 bytes at the application layer. 
 
+![Sony HT‑S60 UI preview](preview.png)
+
 ## Features
 - **Power On / Power Off** 
 - **Volume Slider** 
